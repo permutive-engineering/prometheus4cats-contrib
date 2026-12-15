@@ -37,7 +37,7 @@ object Dependencies {
   )
 
   lazy val `prometheus4cats-contrib-fs2-kafka` = Seq(
-    "org.typelevel" %% "fs2-kafka"                % "4.2.0",
+    "org.typelevel" %% "fs2-kafka"                % "4.2.1",
     "com.permutive" %% "prometheus4cats"          % "6.0.0",
     "io.prometheus"  % "prometheus-metrics-model" % "1.10.0"
   ) ++ Seq(
