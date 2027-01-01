@@ -26,7 +26,7 @@ object Dependencies {
     "io.prometheus"    % "prometheus-metrics-model" % "1.10.0"
   ) ++ Seq(
     "com.google.cloud" % "google-cloud-bigtable-emulator" % "0.229.0",
-    "org.scalameta"   %% "munit"                          % "1.3.6",
+    "org.scalameta"   %% "munit"                          % "1.3.7",
     "org.typelevel"   %% "cats-effect-testkit"            % "3.7.1",
     "org.typelevel"   %% "munit-cats-effect"              % "2.2.1"
   ).map(_ % Test)
