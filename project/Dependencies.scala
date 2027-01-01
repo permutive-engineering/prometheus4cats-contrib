@@ -7,7 +7,7 @@ object Dependencies {
   lazy val `prometheus4cats-contrib-cats-effect` = Seq(
     "com.permutive" %% "prometheus4cats"          % "6.0.0",
     "io.prometheus"  % "prometheus-metrics-model" % "1.10.0",
-    "org.typelevel" %% "cats-effect"              % "3.7.1"
+    "org.typelevel" %% "cats-effect"              % "3.7.2"
   )
 
   lazy val `prometheus4cats-contrib-trace4cats` = Seq(
@@ -27,7 +27,7 @@ object Dependencies {
   ) ++ Seq(
     "com.google.cloud" % "google-cloud-bigtable-emulator" % "0.229.0",
     "org.scalameta"   %% "munit"                          % "1.3.7",
-    "org.typelevel"   %% "cats-effect-testkit"            % "3.7.1",
+    "org.typelevel"   %% "cats-effect-testkit"            % "3.7.2",
     "org.typelevel"   %% "munit-cats-effect"              % "2.2.1"
   ).map(_ % Test)
 
@@ -45,7 +45,7 @@ object Dependencies {
     "com.dimafeng"  %% "testcontainers-scala-munit"                % "0.44.1",
     "com.permutive" %% "prometheus4cats-java"                      % "6.0.0",
     "io.prometheus"  % "prometheus-metrics-exposition-textformats" % "1.10.0",
-    "org.typelevel" %% "cats-effect-testkit"                       % "3.7.1",
+    "org.typelevel" %% "cats-effect-testkit"                       % "3.7.2",
     "org.typelevel" %% "munit-cats-effect"                         % "2.2.1"
   ).map(_ % Test)
 
