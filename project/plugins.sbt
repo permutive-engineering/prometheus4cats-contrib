@@ -6,7 +6,7 @@ addSbtPlugin("com.alejandrohdezma"               % "sbt-github-header"     % "0.
 addSbtPlugin("com.alejandrohdezma"               % "sbt-scalafix-defaults" % "0.16.0")
 addSbtPlugin("com.alejandrohdezma"               % "sbt-scalafmt-defaults" % "0.11.0")
 addSbtPlugin("com.alejandrohdezma"               % "sbt-mdoc-toc"          % "0.6.0")
-addSbtPlugin("com.alejandrohdezma"               % "sbt-modules"           % "0.6.0")
+addSbtPlugin("com.alejandrohdezma"               % "sbt-modules"           % "0.7.0")
 addSbtPlugin("com.thoughtworks.sbt-api-mappings" % "sbt-api-mappings"      % "3.1.0")
 addSbtPlugin("com.github.sbt"                    % "sbt-ci-release"        % "1.12.1")
 addSbtPlugin("com.github.sbt"                    % "sbt-header"            % "5.11.0")
