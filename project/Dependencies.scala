@@ -12,7 +12,7 @@ object Dependencies {
 
   lazy val `prometheus4cats-contrib-trace4cats` = Seq(
     "com.permutive"    %% "prometheus4cats" % "6.0.0",
-    "io.janstenpickle" %% "trace4cats-core" % "0.14.7"
+    "io.janstenpickle" %% "trace4cats-core" % "0.14.10"
   )
 
   lazy val `prometheus4cats-contrib-refreshable` = Seq(
